@@ -14,6 +14,7 @@ A beautiful, compact Chrome sidebar extension for managing nested tasks and subt
 ## Icon Setup
 
 Place your icons in the `icons` folder:
+
 - `icons/icon16.png` (16x16, used in Chrome and sidebar header)
 - `icons/icon128.png` (128x128, used in Chrome extension page)
 
@@ -37,33 +38,40 @@ The header in the sidebar displays the icon next to "TaskFlow".
 ## Usage
 
 ### Adding Tasks
+
 - Type in the top input field and press Enter or click the "Add Task" button
 - Each task can have unlimited subtasks
 
 ### Adding Subtasks
+
 - Click the "Add Subtask" button on any task
 - Enter subtask text and press Enter or click "Add Subtask"
 - Subtasks can have their own subtasks!
 
 ### Reordering Tasks
+
 - Drag tasks by the handle icon
 - Drop them at the desired position
 - You can only reorder tasks within the same level
 
 ### Completing Tasks
+
 - Click the checkbox next to any task
 - Completed tasks show with strikethrough text
 
 ### Deleting Tasks
+
 - Click the delete (trash) button to remove a task
 - This also deletes all its subtasks
 
 ### Showing/Hiding Subtasks
+
 - Click "Hide" or "Show" to toggle subtask visibility
 
 ## Notes
 
 **Icons:** The extension requires icon files (icon16.png, icon48.png, icon128.png). You can:
+
 - Create your own icons
 - Use any icon generator online
 - Or temporarily comment out the "icons" section in manifest.json
@@ -83,6 +91,7 @@ TaskFlow/
 ## Color Scheme
 
 The extension uses soft, pastel gradients:
+
 - Purple to pink gradients (#667eea → #764ba2)
 - Peach gradients (#ffecd2 → #fcb69f)
 - Cyan to pink (#a8edea → #fed6e3)
