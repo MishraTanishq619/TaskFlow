@@ -19,14 +19,6 @@ Place your icons in the `icons` folder:
 
 The header in the sidebar displays the icon next to "TaskFlow".
 
-## Installation
-
-1. Open Chrome and go to `chrome://extensions/`
-2. Enable "Developer mode"
-3. Click "Load unpacked"
-4. Select the `TaskFlow` folder
-5. Click the extension icon to open the sidebar
-
 - ✨ Clean, gradient-based UI with light colors
 - 📋 Unlimited nested subtasks (tasks → subtasks → sub-subtasks, etc.)
 - 🎯 Drag and drop to reorder tasks at the same level
@@ -41,7 +33,6 @@ The header in the sidebar displays the icon next to "TaskFlow".
 3. Click "Load unpacked"
 4. Select this folder (`TaskFlow`)
 5. Click on the extension icon in your toolbar to open the sidebar
-
 
 ## Usage
 
@@ -78,7 +69,6 @@ The header in the sidebar displays the icon next to "TaskFlow".
 - Or temporarily comment out the "icons" section in manifest.json
 
 ## File Structure
-
 
 ```
 TaskFlow/
