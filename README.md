@@ -1,4 +1,4 @@
-# Sidebar Todo List Chrome Extension
+# TaskFlow
 
 A beautiful hierarchical todo list Chrome extension with nested tasks and drag-and-drop functionality.
 

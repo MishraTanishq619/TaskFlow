@@ -120,10 +120,10 @@ function toggleSubtasks(id) {
   
   if (container.classList.contains('hidden')) {
     container.classList.remove('hidden');
-    btn.textContent = '▼ Hide';
+    btn.textContent = '▼';
   } else {
     container.classList.add('hidden');
-    btn.textContent = '▶ Show';
+    btn.textContent = '▶';
   }
 }
 
@@ -163,9 +163,9 @@ function createTaskElement(task, index, level) {
              data-task-id="${task.id}">
       <span class="task-text ${task.completed ? 'completed' : ''}">${escapeHtml(task.text)}</span>
       <div class="task-actions">
-        ${hasSubtasks ? `<button class="task-btn toggle-subtasks" data-toggle-id="${task.id}">▼ Hide</button>` : ''}
-        <button class="task-btn add-subtask-btn-trigger" data-task-id="${task.id}">+ Sub</button>
-        <button class="task-btn delete-btn" data-task-id="${task.id}">×</button>
+        ${hasSubtasks ? `<button class="task-btn toggle-subtasks" data-toggle-id="${task.id}" title="Toggle Subtasks">▼</button>` : ''}
+        <button class="task-btn add-subtask-btn-trigger" data-task-id="${task.id}" title="Add Subtask">+</button>
+        <button class="task-btn delete-btn" data-task-id="${task.id}" title="Delete">×</button>
       </div>
     </div>
     
